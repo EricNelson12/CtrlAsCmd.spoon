@@ -24,3 +24,7 @@ hs.loadSpoon("CtrlAsCmd")
 spoon.CtrlAsCmd.excludeApps = {"Terminal", "iTerm2"}
 spoon.CtrlAsCmd:start()
 ```
+
+## License
+
+[MIT](LICENSE)

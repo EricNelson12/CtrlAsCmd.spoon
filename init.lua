@@ -9,6 +9,7 @@ obj.__index = obj
 obj.name = "CtrlAsCmd"
 obj.version = "1.0"
 obj.author = "Eric Nelson"
+obj.license = "MIT - https://opensource.org/licenses/MIT"
 
 --- CtrlAsCmd.excludeApps
 --- Variable
